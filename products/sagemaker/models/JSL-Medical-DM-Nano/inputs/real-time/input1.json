@@ -1,0 +1,29 @@
+{
+    "model": "Medical-DM-Nano",
+    "state": "Follow-up visit after appendectomy 10 days ago. Incisions are clean, dry and closed. No redness or drainage. Pain well controlled with acetaminophen. Eating normally.",
+    "questions": {
+        "concern": {
+            "type": "score",
+            "instructions": "How worried should the care team be about this patient right now?",
+            "criteria": [
+                "Stable: no concern",
+                "Mild concern: watch and repeat measurements",
+                "Moderate concern: needs treatment on the ward",
+                "Critical: needs intensive care assessment now"
+            ]
+        },
+        "wound": {
+            "type": "choice",
+            "instructions": "Which describes the wound?",
+            "criteria": {
+                "healing": "Healing normally",
+                "infected": "Infected",
+                "open": "Opened up or leaking"
+            }
+        },
+        "wound_infection": {
+            "type": "noul",
+            "instructions": "Is there any sign of wound infection?"
+        }
+    }
+}

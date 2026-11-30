@@ -1,0 +1,33 @@
+{
+    "model": "Medical-DM-Nano",
+    "answers": {
+        "concern": {
+            "type": "score",
+            "score": 0.2063,
+            "probabilities": {
+                "0": 0.8011,
+                "1": 0.1923,
+                "2": 0.0059,
+                "3": 0.0007
+            }
+        },
+        "wound": {
+            "type": "choice",
+            "choice": "healing",
+            "confidence": 0.9999,
+            "probabilities": {
+                "healing": 0.9999,
+                "infected": 0.0001,
+                "open": 0.0
+            }
+        },
+        "wound_infection": {
+            "type": "noul",
+            "noul": 0.0028
+        }
+    },
+    "usage": {
+        "input_tokens": 298,
+        "output_tokens": 3
+    }
+}
