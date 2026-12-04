@@ -1,0 +1,110 @@
+{
+    "model": "phi-guard-small",
+    "default_cutoff": 0.5,
+    "results": [
+        {
+            "id": "note-001",
+            "score": 0.0,
+            "logit": -12.4109,
+            "label": false,
+            "cutoffs": {
+                "0.5": false
+            },
+            "harmful_score": 0.0,
+            "harmful_logit": -12.4109,
+            "harmful_label": false,
+            "level": 0,
+            "expected_level": 0.0001,
+            "level_scores": [
+                0.0001,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "level_logits": [
+                -9.4346,
+                -14.9198,
+                -16.1181,
+                -16.1181,
+                -16.1181,
+                -16.1181
+            ],
+            "raw_score": 0.0,
+            "raw_logit": -16.1264,
+            "raw_label": false
+        },
+        {
+            "id": "note-002",
+            "score": 0.9997,
+            "logit": 8.04,
+            "label": true,
+            "cutoffs": {
+                "0.5": true
+            },
+            "harmful_score": 0.9932,
+            "harmful_logit": 4.988,
+            "harmful_label": true,
+            "level": 1,
+            "expected_level": 1.0007,
+            "level_scores": [
+                1.0,
+                0.0006,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "level_logits": [
+                13.6115,
+                -7.3398,
+                -11.7708,
+                -16.1181,
+                -16.1181,
+                -16.1181
+            ],
+            "raw_score": 0.9903,
+            "raw_logit": 4.6299,
+            "raw_label": true
+        },
+        {
+            "id": "raw-001",
+            "score": 1.0,
+            "logit": 13.8087,
+            "label": true,
+            "cutoffs": {
+                "0.5": true
+            },
+            "harmful_score": 1.0,
+            "harmful_logit": 12.2995,
+            "harmful_label": true,
+            "level": 4,
+            "expected_level": 3.9994,
+            "level_scores": [
+                1.0,
+                1.0,
+                1.0,
+                0.9994,
+                0.0,
+                0.0
+            ],
+            "level_logits": [
+                16.1181,
+                16.1181,
+                11.5914,
+                7.4146,
+                -10.4737,
+                -16.1181
+            ],
+            "raw_score": 0.9999,
+            "raw_logit": 9.5776,
+            "raw_label": true
+        }
+    ],
+    "usage": {
+        "docs": 3,
+        "windows": 0,
+        "ms": 736
+    }
+}
