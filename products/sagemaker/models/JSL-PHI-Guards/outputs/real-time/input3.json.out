@@ -1,0 +1,65 @@
+{
+    "model": "phi-guard-ensemble",
+    "guard": "phi-guard-small",
+    "aggregation": "mean_logit",
+    "results": [
+        {
+            "id": "note-001",
+            "score": 0.0,
+            "logit": -10.8223,
+            "label": false,
+            "harmful_score": 0.0,
+            "harmful_logit": -10.8223,
+            "harmful_label": false,
+            "decision": "clean",
+            "agreement": true,
+            "members": {
+                "guard_score": 0.0,
+                "guard_harmful_score": 0.0,
+                "decision_score": 0.0
+            },
+            "level": 0,
+            "level_scores": [
+                0.0001,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "raw_score": 0.0
+        },
+        {
+            "id": "note-002",
+            "score": 0.9997,
+            "logit": 8.2772,
+            "label": true,
+            "harmful_score": 0.9988,
+            "harmful_logit": 6.7519,
+            "harmful_label": true,
+            "decision": "leak",
+            "agreement": true,
+            "members": {
+                "guard_score": 0.9997,
+                "guard_harmful_score": 0.9932,
+                "decision_score": 0.9998
+            },
+            "level": 1,
+            "level_scores": [
+                1.0,
+                0.0006,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "raw_score": 0.9905
+        }
+    ],
+    "usage": {
+        "docs": 2,
+        "windows": 0,
+        "decision_calls": 0,
+        "ms": 418
+    }
+}
