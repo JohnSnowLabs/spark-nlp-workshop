@@ -3,29 +3,29 @@
     "answers": {
         "severity": {
             "type": "score",
-            "score": 2.9974,
+            "score": 2.9999,
             "probabilities": {
                 "0": 0.0,
                 "1": 0.0,
-                "2": 0.0026,
-                "3": 0.9974
+                "2": 0.0001,
+                "3": 0.9999
             }
         },
         "organ": {
             "type": "choice",
             "choice": "infection",
-            "confidence": 0.9957,
+            "confidence": 0.9992,
             "probabilities": {
-                "respiratory": 0.001,
-                "circulation": 0.0023,
-                "kidney": 0.0002,
-                "infection": 0.9965,
+                "respiratory": 0.0003,
+                "circulation": 0.0002,
+                "kidney": 0.0,
+                "infection": 0.9994,
                 "none": 0.0
             }
         },
         "anticoagulated": {
             "type": "noul",
-            "noul": 0.9986
+            "noul": 1.0
         }
     },
     "usage": {

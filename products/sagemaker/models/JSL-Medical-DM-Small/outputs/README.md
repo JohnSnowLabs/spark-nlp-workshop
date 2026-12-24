@@ -240,6 +240,5 @@ A request that cannot be answered returns an HTTP status and a JSON body with th
 |---|---|
 | `400` | The body is not a JSON object, or it has none of the three shapes. The model name of a decision request is wrong. `docs` is empty or a document has no string `text`. The ids of the documents are not unique. `decision_score` is not a number from 0 to 1. `guard` or `aggregation` is not one of the accepted values |
 | `404` | The guard in `model` does not exist |
-| `413` | More documents than the limit of the request: 16,384 for a guard, 64 for the ensemble |
 | `422` | The request does not follow the format (for example a wrong question `type` or `criteria`), or a row of a decision request (or a document of an ensemble request) is longer than 16,384 tokens. `detail` says which |
-| `502`, `503`, `504` | The decision model gave an error, is not available, or did not answer in time |
+| `502`, `503` | The decision model gave an error or is not available |
