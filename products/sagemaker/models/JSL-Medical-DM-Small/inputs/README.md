@@ -113,7 +113,7 @@ Checks de-identified documents for left-over identifiers. A guard reads whole do
 | Field | Description |
 |---|---|
 | `model` | `phi-guard-v0.7` (PHI Guard v0.7) or `phi-guard-v0.7-fast` (PHI Guard v0.7 Fast). An unknown name answers `404` |
-| `docs` | A list of documents, from 1 to 16,384 per request. Each document has a unique `id` (any JSON value) and a `text` (a string) |
+| `docs` | A list of documents. Each document has a unique `id` (any JSON value) and a `text` (a string) |
 
 ---
 
@@ -143,7 +143,7 @@ Combines a guard and the decision model for every document.
 | Field | Description |
 |---|---|
 | `model` | Always `phi-guard-ensemble` |
-| `docs` | A list of documents as for a guard, from 1 to 64 per request. A document can also have a `decision_score` (a number from 0 to 1): the probability of a left-over identifier that you already have. The decision model is not asked for that document |
+| `docs` | A list of documents as for a guard. A document can also have a `decision_score` (a number from 0 to 1): the probability of a left-over identifier that you already have. The decision model is not asked for that document |
 | `guard` | Optional. The guard of the ensemble: `phi-guard-v0.7` (default) or `phi-guard-v0.7-fast` |
 | `aggregation` | Optional. How the two scores are combined: `mean_logit` (default), `mean`, `min` or `max` |
 
